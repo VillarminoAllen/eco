@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrade - Log In</title>
+    <link rel="stylesheet" href="css/auth-style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="glass-card">
+        <h2>Choose Your Login Portal</h2>
+        <p class="auth-subtitle">Continue as an admin or a standard user.</p>
+
+        <?php if (isset($_GET['success'])): ?>
+            <p class="success-msg"><?php echo htmlspecialchars($_GET['success']); ?></p>
+        <?php endif; ?>
+
+        <div class="portal-links">
+            <a href="admin-login.php" class="portal-link-card">
+                <strong>Admin Portal</strong>
+                <span>Log in to manage listings, users, and archive controls.</span>
+            </a>
+            <a href="user-login.php" class="portal-link-card">
+                <strong>User Portal</strong>
+                <span>Log in to view pricing, dashboard insights, and junkshop locations.</span>
+            </a>
+        </div>
+
+        <div class="auth-footer">
+            <p>Need an account? <a href="signup.php">Choose a sign up portal</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
